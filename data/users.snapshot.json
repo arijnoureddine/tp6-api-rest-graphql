@@ -1,0 +1,26 @@
+[
+  {
+    "id": "6ed835a7-6a80-49d2-b415-82ed9bf9a221",
+    "name": "Amira K.",
+    "email": "amira.k@example.com",
+    "password": "xyz753"
+  },
+  {
+    "id": "0d385640-f879-4165-9b57-bfeaa4fce139",
+    "name": "Amira GraphQL",
+    "email": "amira@example.com",
+    "password": "abc123"
+  },
+  {
+    "id": "5743b71f-dab3-4557-af3b-b6137d21508d",
+    "name": "Salma",
+    "email": "salma@example.com",
+    "password": "abc122"
+  },
+  {
+    "id": "0b7d17f3-adff-41a4-8e92-b14347a084d3",
+    "name": "Sarra Ben Ahmed",
+    "email": "sarra@example.com",
+    "password": "654321"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "140b81dc-a4bc-4264-b7ed-a7a7fb6873e3",
+    "userId": "0b7d17f3-adff-41a4-8e92-b14347a084d3",
+    "name": "Tablet Modifiée",
+    "type": "tablet",
+    "serialNumber": "SN-003",
+    "status": "inactive"
+  },
+  {
+    "id": "796f3f7f-a8a4-4a3e-90df-9875155a0dfb",
+    "userId": "0b7d17f3-adff-41a4-8e92-b14347a084d3",
+    "name": "phone Sarra",
+    "type": "phone",
+    "serialNumber": "SN-003",
+    "status": "active"
+  },
+  {
+    "id": "f1912bc4-5e2a-4429-aafa-475e670fd30e",
+    "userId": "0b7d17f3-adff-41a4-8e92-b14347a084d3",
+    "name": "Tablet Sarra",
+    "type": "tablet",
+    "serialNumber": "SN-003",
+    "status": "active"
+  }
+]

@@ -1,0 +1,347 @@
+{
+  "info": {
+    "_postman_id": "654573af-645a-4820-9848-502f4cdae7ab",
+    "name": "tp6SOA_testREST",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "51761863",
+    "_collection_link": "https://go.postman.co/collection/51761863-654573af-645a-4820-9848-502f4cdae7ab?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "test1_create_user",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"Ali Ben Salah\",\r\n  \"email\": \"ali@example.com\",\r\n  \"password\": \"123456\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/users",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "users"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "test 2_cree_user",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"Amira Ben Ali\",\r\n  \"email\": \"amira@example.com\",\r\n  \"password\": \"654321\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/users",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "users"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "test3_recuperation(get)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5000/users",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "users"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "test4_get_by_id",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5000/users/ed00ea63-376c-465e-8bc4-1a2b48b97fc2",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "users",
+            "ed00ea63-376c-465e-8bc4-1a2b48b97fc2"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "test5_update",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"Ali Modifié\",\r\n  \"email\": \"ali@example.com\",\r\n  \"password\": \"newpass\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/users/ed00ea63-376c-465e-8bc4-1a2b48b97fc2",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "users",
+            "ed00ea63-376c-465e-8bc4-1a2b48b97fc2"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "test6_delete",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5000/users/ed00ea63-376c-465e-8bc4-1a2b48b97fc2",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "users",
+            "ed00ea63-376c-465e-8bc4-1a2b48b97fc2"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "test1_devices",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"userId\": \"75fd8082-673c-43e5-8936-88af3ecd1b55\",\r\n  \"name\": \"Mon Laptop\",\r\n  \"type\": \"laptop\",\r\n  \"serialNumber\": \"SN-001\",\r\n  \"status\": \"active\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/devices",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "devices"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "creation des users",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"Sarra Ben Ahmed\",\r\n  \"email\": \"sarra@example.com\",\r\n  \"password\": \"654321\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/users",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "users"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Verification via REST",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5000/users",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "users"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "creation des devices",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "\r\n{\r\n  \"userId\": \"75fd8082-673c-43e5-8936-88af3ecd1b55\",\r\n  \"name\": \"Mon Smartphone\",\r\n  \"type\": \"smartphone\",\r\n  \"serialNumber\": \"SN-002\",\r\n  \"status\": \"active\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/devices",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "devices"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "recuperation des devices",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5000/devices",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "devices"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Mettre a jour les devices",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"Laptop Modifié\",\r\n  \"type\": \"laptop\",\r\n  \"serialNumber\": \"SN-001\",\r\n  \"status\": \"maintenance\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/devices/8df9c684-12cc-40df-acdf-8b201277288a",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "devices",
+            "8df9c684-12cc-40df-acdf-8b201277288a"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "suppression",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5000/users/75fd8082-673c-43e5-8936-88af3ecd1b55",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "users",
+            "75fd8082-673c-43e5-8936-88af3ecd1b55"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "verification de suppression des devices",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5000/devices/user/75fd8082-673c-43e5-8936-88af3ecd1b55",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "devices",
+            "user",
+            "75fd8082-673c-43e5-8936-88af3ecd1b55"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
